@@ -24,7 +24,7 @@
 		"@rocket.chat/apps-engine": "workspace:^",
 		"@types/jest": "~30.0.0",
 		"eslint": "~9.39.4",
-		"mongodb": "6.16.0",
+		"mongodb": "7.9.0",
 		"typescript": "~5.9.3"
 	},
 	"volta": {

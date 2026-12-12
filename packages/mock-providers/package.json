@@ -20,7 +20,7 @@
 		"@rocket.chat/i18n": "workspace:~",
 		"@rocket.chat/ui-contexts": "workspace:^",
 		"@storybook/react": "^8.6.18",
-		"i18next": "~23.4.9",
+		"i18next": "~26.3.4",
 		"react-i18next": "~13.2.2"
 	},
 	"devDependencies": {

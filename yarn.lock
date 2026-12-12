@@ -5307,12 +5307,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mongodb-js/saslprep@npm:^1.1.9":
-  version: 1.1.9
-  resolution: "@mongodb-js/saslprep@npm:1.1.9"
+"@mongodb-js/saslprep@npm:^1.1.5":
+  version: 1.6.5
+  resolution: "@mongodb-js/saslprep@npm:1.6.5"
   dependencies:
     sparse-bitfield: "npm:^3.0.3"
-  checksum: 10/6a0d5e9068635fff59815de387d71be0e3b9d683f1d299876b2760ac18bbf0a1d4b26eff6b1ab89ff8802c20ffb15c047ba675b2cc306a51077a013286c2694a
+  checksum: 10/ddfafb6d2e243710c847289040664709f4c89ef3860938600c9403a5944fef89576e8912ad661da1bacf2889c2f23f8b47af72135046d69b1aa2c9b576bdf9ab
   languageName: node
   linkType: hard
 
@@ -8901,7 +8901,7 @@ __metadata:
     eslint: "npm:~9.39.4"
     jest: "npm:~30.2.0"
     mem: "npm:^8.1.1"
-    mongodb: "npm:6.10.0"
+    mongodb: "npm:7.9.0"
     mongodb-memory-server: "npm:^10.2.3"
     p-limit: "npm:3.1.0"
     typescript: "npm:~5.9.3"
@@ -8934,7 +8934,7 @@ __metadata:
     eventemitter3: "npm:^5.0.4"
     mem: "npm:^8.1.1"
     moleculer: "npm:^0.14.35"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     nats: "npm:^2.28.2"
     pino: "npm:10.3.1"
     polka: "npm:^0.5.2"
@@ -8965,7 +8965,7 @@ __metadata:
     eslint: "npm:~9.39.4"
     human-interval: "npm:^2.0.1"
     moment-timezone: "npm:~0.5.48"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     typescript: "npm:~5.9.3"
   languageName: unknown
   linkType: soft
@@ -9064,7 +9064,7 @@ __metadata:
     eventemitter3: "npm:^5.0.4"
     mem: "npm:^8.1.1"
     moleculer: "npm:^0.14.35"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     nats: "npm:^2.28.2"
     pino: "npm:10.3.1"
     polka: "npm:^0.5.2"
@@ -9117,7 +9117,7 @@ __metadata:
     "@types/jest": "npm:~30.0.0"
     eslint: "npm:~9.39.4"
     jest: "npm:~30.2.0"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     prettier: "npm:~3.3.3"
     typescript: "npm:~5.9.3"
   languageName: unknown
@@ -9133,7 +9133,7 @@ __metadata:
     "@rocket.chat/ui-kit": "workspace:~"
     "@types/express": "npm:^4.17.25"
     eslint: "npm:~9.39.4"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     npm-run-all: "npm:~4.1.5"
     prettier: "npm:~3.3.3"
     rimraf: "npm:^6.0.1"
@@ -9155,7 +9155,7 @@ __metadata:
     "@rocket.chat/random": "workspace:^"
     "@rocket.chat/tsconfig": "workspace:*"
     eslint: "npm:~9.39.4"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     typescript: "npm:~5.9.3"
   languageName: unknown
   linkType: soft
@@ -9198,7 +9198,7 @@ __metadata:
     jest: "npm:~30.2.0"
     jest-websocket-mock: "npm:~2.5.0"
     typescript: "npm:~5.9.3"
-    ws: "npm:~8.19.0"
+    ws: "npm:~8.23.0"
   peerDependencies:
     "@rocket.chat/emitter": "*"
   languageName: unknown
@@ -9238,7 +9238,7 @@ __metadata:
     jest: "npm:~30.2.0"
     mem: "npm:^8.1.1"
     moleculer: "npm:^0.14.35"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     nats: "npm:^2.28.2"
     pino: "npm:10.3.1"
     pino-pretty: "npm:13.1.3"
@@ -9250,7 +9250,7 @@ __metadata:
     typescript: "npm:~5.9.3"
     underscore: "npm:^1.13.8"
     uuid: "npm:^11.1.1"
-    ws: "npm:~8.19.0"
+    ws: "npm:~8.23.0"
   languageName: unknown
   linkType: soft
 
@@ -9334,7 +9334,7 @@ __metadata:
     marked: "npm:^16.1.2"
     matrix-js-sdk: "npm:^38.4.0"
     mem: "npm:^8.1.1"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     pino: "npm:10.3.1"
     pino-pretty: "npm:13.1.3"
     reflect-metadata: "npm:^0.2.2"
@@ -9447,7 +9447,7 @@ __metadata:
     "@types/react-dom": "npm:~18.3.7"
     cross-env: "npm:^7.0.3"
     eslint: "npm:~9.39.4"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     jest: "npm:~30.2.0"
     normalize.css: "npm:^8.0.1"
     npm-run-all: "npm:^4.1.5"
@@ -9534,10 +9534,10 @@ __metadata:
     "@types/react": "npm:~18.3.28"
     "@types/react-dom": "npm:~18.3.7"
     date-fns: "npm:~4.1.0"
-    dompurify: "npm:~3.4.1"
+    dompurify: "npm:~3.5.0"
     eslint: "npm:~9.39.4"
     highlight.js: "npm:11.8.0"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     identity-obj-proxy: "npm:^3.0.0"
     jest: "npm:~30.2.0"
     katex: "npm:~0.16.45"
@@ -9598,7 +9598,7 @@ __metadata:
     "@rocket.chat/tools": "workspace:~"
     "@rocket.chat/tsconfig": "workspace:*"
     eslint: "npm:~9.39.4"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     jest: "npm:~30.2.0"
     typescript: "npm:~5.9.3"
   peerDependencies:
@@ -9622,7 +9622,7 @@ __metadata:
     "@rocket.chat/tracing": "workspace:^"
     "@rocket.chat/tsconfig": "workspace:*"
     eslint: "npm:~9.39.4"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     prettier: "npm:~3.3.3"
     typescript: "npm:~5.9.3"
   languageName: unknown
@@ -9736,13 +9736,13 @@ __metadata:
     cssnano: "npm:^7.1.7"
     date-fns: "npm:~4.1.0"
     desvg-loader: "npm:^0.1.0"
-    dompurify: "npm:~3.4.1"
+    dompurify: "npm:~3.5.0"
     emoji-mart: "npm:^3.0.1"
     eslint: "npm:~9.39.4"
     file-loader: "npm:^6.2.0"
     history: "npm:~5.3.0"
     html-webpack-plugin: "npm:~5.6.7"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     if-env: "npm:^1.0.4"
     lorem-ipsum: "npm:^2.0.8"
     mem: "npm:^8.1.1"
@@ -9896,7 +9896,7 @@ __metadata:
     "@rocket.chat/core-typings": "workspace:~"
     date-fns: "npm:~4.1.0"
     eslint: "npm:~9.39.4"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     jest: "npm:~30.2.0"
     moment: "npm:^2.30.1"
     typescript: "npm:~5.9.3"
@@ -10140,7 +10140,7 @@ __metadata:
     date.js: "npm:~0.3.3"
     debug: "npm:~4.3.7"
     docker-compose: "npm:^0.24.8"
-    dompurify: "npm:~3.4.1"
+    dompurify: "npm:~3.5.0"
     drachtio-srf: "patch:drachtio-srf@npm%3A5.0.12#~/.yarn/patches/drachtio-srf-npm-5.0.12-b0b1afaad6.patch"
     ejson: "npm:^2.2.3"
     emailreplyparser: "npm:^0.0.5"
@@ -10169,7 +10169,7 @@ __metadata:
     hono: "npm:4.12.23"
     http-proxy-agent: "npm:^7.0.2"
     human-interval: "npm:^2.0.1"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     i18next-http-backend: "npm:^3.0.6"
     i18next-sprintf-postprocessor: "npm:^0.2.2"
     iconv-lite: "npm:^0.6.3"
@@ -10206,7 +10206,7 @@ __metadata:
     moment: "npm:^2.30.1"
     moment-timezone: "npm:^0.5.48"
     mongo-message-queue: "npm:^1.1.0"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     nats: "npm:^2.28.2"
     node-dogstatsd: "npm:^0.0.7"
     node-fetch: "npm:2.7.0"
@@ -10322,7 +10322,7 @@ __metadata:
     "@types/react": "npm:~18.3.28"
     "@types/react-dom": "npm:~18.3.7"
     eslint: "npm:~9.39.4"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     jest: "npm:~30.2.0"
     react: "npm:~18.3.1"
     react-dom: "npm:~18.3.1"
@@ -10342,7 +10342,7 @@ __metadata:
     "@rocket.chat/core-typings": "workspace:^"
     "@types/node-rsa": "npm:^1.1.4"
     eslint: "npm:~9.39.4"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     typescript: "npm:~5.9.3"
   languageName: unknown
   linkType: soft
@@ -10377,7 +10377,7 @@ __metadata:
     "@rocket.chat/jest-presets": "workspace:~"
     eslint: "npm:~9.39.4"
     jest: "npm:~30.2.0"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     typescript: "npm:~5.9.3"
   peerDependencies:
     mongodb: 6.10.0
@@ -10426,7 +10426,7 @@ __metadata:
     eslint: "npm:~9.39.4"
     jest: "npm:~30.2.0"
     mem: "npm:^8.1.1"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     typescript: "npm:~5.9.3"
   languageName: unknown
   linkType: soft
@@ -10443,7 +10443,7 @@ __metadata:
     "@types/jest": "npm:~30.0.0"
     eslint: "npm:~9.39.4"
     jest: "npm:~30.2.0"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     typescript: "npm:~5.9.3"
   languageName: unknown
   linkType: soft
@@ -10473,12 +10473,12 @@ __metadata:
     emoji-toolkit: "npm:^7.0.1"
     eslint: "npm:~9.39.4"
     eventemitter3: "npm:^5.0.4"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     jest: "npm:~30.2.0"
     mem: "npm:^8.1.1"
     moment-timezone: "npm:^0.5.48"
     mongo-message-queue: "npm:^1.1.0"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     pino: "npm:10.3.1"
     typescript: "npm:~5.9.3"
   languageName: unknown
@@ -10511,13 +10511,13 @@ __metadata:
     emoji-toolkit: "npm:^7.0.1"
     eslint: "npm:~9.39.4"
     eventemitter3: "npm:^5.0.4"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     i18next-sprintf-postprocessor: "npm:^0.2.2"
     mem: "npm:^8.1.1"
     moleculer: "npm:^0.14.35"
     moment-timezone: "npm:^0.5.48"
     mongo-message-queue: "npm:^1.1.0"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     nats: "npm:^2.28.2"
     pino: "npm:10.3.1"
     polka: "npm:^0.5.2"
@@ -10598,7 +10598,7 @@ __metadata:
     buffer: "npm:~6.0.3"
     emoji-toolkit: "npm:^7.0.1"
     eslint: "npm:~9.39.4"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     jest: "npm:~30.2.0"
     moment: "npm:^2.30.1"
     moment-timezone: "npm:^0.5.48"
@@ -10660,7 +10660,7 @@ __metadata:
     eventemitter3: "npm:^5.0.4"
     mem: "npm:^8.1.1"
     moleculer: "npm:^0.14.35"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     nats: "npm:^2.28.2"
     pino: "npm:10.3.1"
     polka: "npm:^0.5.2"
@@ -10683,7 +10683,7 @@ __metadata:
     "@types/node": "npm:~22.19.17"
     eslint: "npm:~9.39.4"
     jest: "npm:~30.2.0"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     typescript: "npm:~5.9.3"
   languageName: unknown
   linkType: soft
@@ -10722,7 +10722,7 @@ __metadata:
     moleculer: "npm:^0.14.35"
     moment-timezone: "npm:^0.5.48"
     mongo-message-queue: "npm:^1.1.0"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     nats: "npm:^2.28.2"
     pino: "npm:10.3.1"
     polka: "npm:^0.5.2"
@@ -10791,7 +10791,7 @@ __metadata:
     ajv: "npm:^8.17.1"
     ajv-formats: "npm:^3.0.1"
     eslint: "npm:~9.39.4"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     typescript: "npm:~5.9.3"
   languageName: unknown
   linkType: soft
@@ -10991,9 +10991,9 @@ __metadata:
     "@types/jest": "npm:~30.0.0"
     "@types/react": "npm:~18.3.28"
     "@types/react-dom": "npm:~18.3.7"
-    dompurify: "npm:~3.4.1"
+    dompurify: "npm:~3.5.0"
     eslint: "npm:~9.39.4"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     jest: "npm:~30.2.0"
     overlayscrollbars: "npm:~2.11.5"
     overlayscrollbars-react: "npm:^0.5.6"
@@ -11057,7 +11057,7 @@ __metadata:
     "@react-aria/toolbar": "*"
     "@rocket.chat/fuselage": "*"
     "@rocket.chat/icons": "*"
-    "@rocket.chat/ui-client": 31.0.0-rc.0
+    "@rocket.chat/ui-client": 31.0.0
     react: "*"
     react-dom: "*"
   languageName: unknown
@@ -11083,9 +11083,9 @@ __metadata:
     "@types/react": "npm:~18.3.28"
     "@types/react-dom": "npm:~18.3.7"
     eslint: "npm:~9.39.4"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     jest: "npm:~30.2.0"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     react: "npm:~18.3.1"
     react-dom: "npm:~18.3.1"
     react-virtuoso: "npm:~4.12.8"
@@ -11216,7 +11216,7 @@ __metadata:
     "@types/react-dom": "npm:~18.3.7"
     date-fns: "npm:~4.1.0"
     eslint: "npm:~9.39.4"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     jest: "npm:~30.2.0"
     jest-axe: "npm:~10.0.0"
     react: "npm:~18.3.1"
@@ -11314,9 +11314,9 @@ __metadata:
     "@testing-library/react": "npm:~16.3.2"
     "@types/react": "npm:~18.3.28"
     "@types/react-dom": "npm:~18.3.7"
-    dompurify: "npm:~3.4.1"
+    dompurify: "npm:~3.5.0"
     eslint: "npm:~9.39.4"
-    i18next: "npm:~23.4.9"
+    i18next: "npm:~26.3.4"
     react: "npm:~18.3.1"
     react-dom: "npm:~18.3.1"
     react-hook-form: "npm:~7.45.4"
@@ -11328,7 +11328,7 @@ __metadata:
   peerDependencies:
     "@rocket.chat/layout": "*"
     "@rocket.chat/tools": 0.3.0
-    "@rocket.chat/ui-contexts": 31.0.0-rc.0
+    "@rocket.chat/ui-contexts": 31.0.0
     "@tanstack/react-query": "*"
     react: "*"
     react-hook-form: "*"
@@ -16163,7 +16163,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"acorn@npm:^8.12.1, acorn@npm:^8.14.0, acorn@npm:^8.4.1":
+"acorn@npm:^8.12.1, acorn@npm:^8.4.1":
   version: 8.14.0
   resolution: "acorn@npm:8.14.0"
   bin:
@@ -17885,14 +17885,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"bson@npm:^6.10.0":
-  version: 6.10.1
-  resolution: "bson@npm:6.10.1"
-  checksum: 10/7b6d2a4c877bbe27d9e7fa0cd31e6b446ba08c5d70927403a6d42abf6e354fd12e79daf562fa5cc36e85cb8e701edc2ebdc2381c75c2376dde0f5e8d7ee3fd1b
-  languageName: node
-  linkType: hard
-
-"bson@npm:^6.7.1":
+"bson@npm:^6.7.0, bson@npm:^6.7.1":
   version: 6.10.4
   resolution: "bson@npm:6.10.4"
   checksum: 10/8a79a452219a13898358a5abc93e32bc3805236334f962661da121ce15bd5cade27718ba3310ee2a143ff508489b08467eed172ecb2a658cb8d2e94fdb76b215
@@ -20591,15 +20584,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dompurify@npm:~3.4.1":
-  version: 3.4.1
-  resolution: "dompurify@npm:3.4.1"
+"dompurify@npm:~3.5.0":
+  version: 3.5.0
+  resolution: "dompurify@npm:3.5.0"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10/dcaf945376eff2a61841b205501b163b2c8ae9afe7251e68276b561d9fcf943cefc67e2631fdeae080b52a8b37c96e6beb7e6ae80ad8a83692ff67965dd6b4db
+  checksum: 10/958811c76d518c10683b78c06701552f3dd5fbc3b2de0070de5ebaa14bfd7587e1e6953e8c60852b87e02ae8e84174666f165849f6940b48efc913379e856423
   languageName: node
   linkType: hard
 
@@ -24181,8 +24174,8 @@ __metadata:
   linkType: hard
 
 "http-proxy-middleware@npm:^2.0.9":
-  version: 2.0.9
-  resolution: "http-proxy-middleware@npm:2.0.9"
+  version: 2.0.12
+  resolution: "http-proxy-middleware@npm:2.0.12"
   dependencies:
     "@types/http-proxy": "npm:^1.17.8"
     http-proxy: "npm:^1.18.1"
@@ -24194,7 +24187,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/express":
       optional: true
-  checksum: 10/4ece416a91d52e96f8136c5f4abfbf7ac2f39becbad21fa8b158a12d7e7d8f808287ff1ae342b903fd1f15f2249dee87fabc09e1f0e73106b83331c496d67660
+  checksum: 10/63e159d2d1f956070bda6e4ac98b2427f0abebd11bb292f9838f06ce6eaf4aa73ca9b5a86c98ecbc0f6eb37c2f00fd1f24a840a51c7cd6244d086c804fe1cac3
   languageName: node
   linkType: hard
 
@@ -24306,6 +24299,18 @@ __metadata:
   dependencies:
     "@babel/runtime": "npm:^7.22.5"
   checksum: 10/2f9de44e9771c1df97b10ecec25e429b530e6bfbb388e4adfa01c360217db04d29c7c19868fd7be9973abfecfb7ea2d146b2682f00dd41db5fb75a139db2ac38
+  languageName: node
+  linkType: hard
+
+"i18next@npm:~26.3.4":
+  version: 26.3.4
+  resolution: "i18next@npm:26.3.4"
+  peerDependencies:
+    typescript: ^5 || ^6
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 10/133ba9a5f76c1d57337f0dcc1b0ab0ff987714a1863813dcc95024531074c6d92603a19b0bac9c16a6b04c734742d8d098da0c222bef5a9562bdde231ea4b221
   languageName: node
   linkType: hard
 
@@ -28753,12 +28758,12 @@ __metadata:
   linkType: hard
 
 "mongodb-connection-string-url@npm:^3.0.0":
-  version: 3.0.1
-  resolution: "mongodb-connection-string-url@npm:3.0.1"
+  version: 3.0.2
+  resolution: "mongodb-connection-string-url@npm:3.0.2"
   dependencies:
     "@types/whatwg-url": "npm:^11.0.2"
-    whatwg-url: "npm:^13.0.0"
-  checksum: 10/f58918305637995c69a9a765ce3b442695195bb387d4deabfd9f1700bddc9d74e66136ff78e1d4aa24eb6877ae9b0f80c2699ebac8cadb0475b272da44a2623a
+    whatwg-url: "npm:^14.1.0 || ^13.0.0"
+  checksum: 10/99ac939a67cc963b90cfe70a8e45250a8386c531be7d22ffa5d1f3e5dd2406b149fb823b91ac161e4a4a29dfac754b49bca8f6dd786cfc66ae0ca80db5f5f23d
   languageName: node
   linkType: hard
 
@@ -28796,8 +28801,8 @@ __metadata:
   version: 6.10.0
   resolution: "mongodb@npm:6.10.0"
   dependencies:
-    "@mongodb-js/saslprep": "npm:^1.1.9"
-    bson: "npm:^6.10.0"
+    "@mongodb-js/saslprep": "npm:^1.1.5"
+    bson: "npm:^6.7.0"
     mongodb-connection-string-url: "npm:^3.0.0"
   peerDependencies:
     "@aws-sdk/credential-providers": ^3.188.0
@@ -31709,7 +31714,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"punycode@npm:^2.1.0, punycode@npm:^2.3.0, punycode@npm:^2.3.1":
+"punycode@npm:^2.1.0, punycode@npm:^2.3.1":
   version: 2.3.1
   resolution: "punycode@npm:2.3.1"
   checksum: 10/febdc4362bead22f9e2608ff0171713230b57aff9dddc1c273aa2a651fbd366f94b7d6a71d78342a7c0819906750351ca7f2edd26ea41b626d87d6a13d1bd059
@@ -33362,7 +33367,7 @@ __metadata:
     jaeger-client: "npm:^3.19.0"
     mem: "npm:^8.1.1"
     moleculer: "npm:^0.14.35"
-    mongodb: "npm:6.16.0"
+    mongodb: "npm:7.9.0"
     nats: "npm:^2.28.2"
     npm-run-all: "npm:^4.1.5"
     pino: "npm:10.3.1"
@@ -33371,7 +33376,7 @@ __metadata:
     sodium-plus: "npm:^0.9.0"
     ts-node: "npm:^10.9.2"
     typescript: "npm:~5.9.3"
-    ws: "npm:~8.19.0"
+    ws: "npm:~8.23.0"
   languageName: unknown
   linkType: soft
 
@@ -35551,16 +35556,16 @@ __metadata:
   linkType: hard
 
 "terser@npm:^5.10.0, terser@npm:^5.31.1":
-  version: 5.43.1
-  resolution: "terser@npm:5.43.1"
+  version: 5.51.4
+  resolution: "terser@npm:5.51.4"
   dependencies:
     "@jridgewell/source-map": "npm:^0.3.3"
-    acorn: "npm:^8.14.0"
+    acorn: "npm:^8.15.0"
     commander: "npm:^2.20.0"
     source-map-support: "npm:~0.5.20"
   bin:
     terser: bin/terser
-  checksum: 10/c0a0fd62319e0ce66e800f57ae12ef4ca45f12e9422dac160b866f0d890d01f8b547c96de2557b8443d96953db36be5d900e8006436ef9f628dbd38082e8fe5d
+  checksum: 10/d6460ed13339687abb2eee7caac30b1b446dde984692fc5dfee7d0eeb69d15aca23e8611bd35184016c508cd5be8e566ef8da45669b35132fbef7e78a2adcab1
   languageName: node
   linkType: hard
 
@@ -35834,15 +35839,6 @@ __metadata:
   dependencies:
     tldts: "npm:^6.1.32"
   checksum: 10/de430e6e6d34b794137e05b8ac2aa6b74ebbe6cdceb4126f168cf1e76101162a4b2e0e7587c3b70e728bd8654fc39958b2035be7619ee6f08e7257610ba4cd04
-  languageName: node
-  linkType: hard
-
-"tr46@npm:^4.1.1":
-  version: 4.1.1
-  resolution: "tr46@npm:4.1.1"
-  dependencies:
-    punycode: "npm:^2.3.0"
-  checksum: 10/ca811409c46de84618e4e7f90469184b50d16618b2f027a5ebeccb0d83ee7f51eca229e71f5b15cdec008ca247ad2ccabfdd3daf861604fcc7e341d0c35c30ca
   languageName: node
   linkType: hard
 
@@ -37542,17 +37538,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"whatwg-url@npm:^13.0.0":
-  version: 13.0.0
-  resolution: "whatwg-url@npm:13.0.0"
-  dependencies:
-    tr46: "npm:^4.1.1"
-    webidl-conversions: "npm:^7.0.0"
-  checksum: 10/1675f5b786bbc2809de8bde5e0c99790cd50c36227942c851b1c2445cc1860a26fd15a4d6eca2cd996882bfde93b66fbc88864cd9b84f2c725427afd81e0f024
-  languageName: node
-  linkType: hard
-
-"whatwg-url@npm:^14.0.0, whatwg-url@npm:^14.1.1":
+"whatwg-url@npm:^14.0.0, whatwg-url@npm:^14.1.0 || ^13.0.0, whatwg-url@npm:^14.1.1":
   version: 14.2.0
   resolution: "whatwg-url@npm:14.2.0"
   dependencies:
@@ -37830,9 +37816,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ws@npm:~8.19.0":
-  version: 8.19.0
-  resolution: "ws@npm:8.19.0"
+"ws@npm:~8.23.0":
+  version: 8.23.0
+  resolution: "ws@npm:8.23.0"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ">=5.0.2"
@@ -37841,7 +37827,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10/26e4901e93abaf73af9f26a93707c95b4845e91a7a347ec8c569e6e9be7f9df066f6c2b817b2d685544e208207898a750b78461e6e8d810c11a370771450c31b
+  checksum: 10/b9e8e16346288769bc945595e4dbb79e94f921e944e798ff7319e422efa05b10f670b2724b34729223689f4b9678e3089998392d236f10cbeccd5465a1b32c0a
   languageName: node
   linkType: hard
 
